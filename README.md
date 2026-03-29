@@ -1,5 +1,11 @@
 # nf-core/pipeline
 
+This is a pipeline designed to help make algal genome assemblies easier, but will also work across the tree of life, especially for understudied organisms
+
+README documentation in progress...
+
+----- NF-CORE TEMPLATE -----
+
 ## Introduction
 
 **nf-core/pipeline** is a bioinformatics pipeline that ...
